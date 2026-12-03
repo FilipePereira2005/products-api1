@@ -18,6 +18,10 @@ public class ErrorResponse {
         return message;
     }
 
+    public int getStatus() {
+        return status;
+    }
+
     public LocalDateTime getTimestamp() {
         return timestamp;
     }
